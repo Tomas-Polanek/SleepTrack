@@ -1,0 +1,21 @@
+{
+  "name": "sleeptrack-server",
+  "version": "1.0.0",
+  "description": "Backend pro aplikaci SleepTrack - sledovani spanku",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "author": "Tomas Polanek",
+  "license": "ISC",
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

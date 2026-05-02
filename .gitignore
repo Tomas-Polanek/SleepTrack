@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Claude Code
+.claude/
+
+# Storage data - zaznamy spanku (JSON soubory na disku)
+server/dao/storage/sleepRecordList/
+!server/dao/storage/sleepRecordList/.gitkeep
+
+# Lokalni testovaci frontend - neni soucasti odevzdaneho ukolu
+test-frontend/
