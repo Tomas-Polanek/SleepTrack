@@ -16,10 +16,6 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
-
-# Claude Code
-.claude/
-
 # Storage data - zaznamy spanku (JSON soubory na disku)
 server/dao/storage/sleepRecordList/
 !server/dao/storage/sleepRecordList/.gitkeep
