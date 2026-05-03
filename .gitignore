@@ -16,6 +16,7 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
 # Storage data - zaznamy spanku (JSON soubory na disku)
 server/dao/storage/sleepRecordList/
 !server/dao/storage/sleepRecordList/.gitkeep
