@@ -1,34 +1,57 @@
+<div align="center">
+
+<img src="client/public/favicon.svg" alt="SleepTrack" width="112" />
+
 # SleepTrack
 
-Webová aplikace pro sledování spánku. Umožňuje zaznamenávat záznamy spánku, zobrazovat je v kalendáři a prohlížet statistiky.
+**A web app for tracking your sleep.**
+Log your nights, see them in a calendar and look at the statistics.
 
-## Technologie
+React · Vite · Tailwind CSS · Node.js · Express
 
-- **Frontend:** React, Vite, Tailwind CSS
-- **Backend:** Node.js, Express
-- **Validace:** AJV
-- **Ukládání dat:** JSON soubory na disku
+</div>
 
-## Spuštění
+## What it does
 
-Spusť každou část ve vlastním terminálu. Server musí běžet před klientem.
+- **Sleep records:** create, view, edit and delete a record of one night.
+- **Calendar:** all your records laid out by day.
+- **Statistics:** an overview of your sleep over time.
+- **Quality categories:** every record is rated with one of four categories (Výborný, Dobrý, Průměrný, Špatný).
+- **Validation:** the server validates input with AJV.
 
-**Server** (terminál 1):
+## Tech
+
+| Part | Used |
+|---|---|
+| Frontend | React 19, Vite, Tailwind CSS 4 |
+| Backend | Node.js, Express 4 |
+| Validation | AJV |
+| Storage | JSON files on the server's disk, one file per record |
+
+Structure:
+- `client/` the React app (pages, components, API client)
+- `server/` the Express API with `controller/`, `abl/` (application logic) and `dao/` (file storage)
+
+## Run it
+
+Start each part in its own terminal. The server has to be running before the client.
+
+**Server** (terminal 1, listens on `http://localhost:8888`):
 ```bash
 cd server
 npm install
 npm run dev
 ```
 
-**Klient** (terminál 2):
+**Client** (terminal 2):
 ```bash
 cd client
 npm install
 npm run dev
 ```
 
-Aplikace běží na `http://localhost:5173`.
+The app runs at `http://localhost:5173`.
 
-## Autor
+## Author
 
 Tomáš Polánek
