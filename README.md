@@ -17,7 +17,6 @@ React · Vite · Tailwind CSS · Node.js · Express
 - **Calendar:** all your records laid out by day.
 - **Statistics:** an overview of your sleep over time.
 - **Quality categories:** every record is rated with one of four categories (Výborný, Dobrý, Průměrný, Špatný).
-- **Validation:** the server validates input with AJV.
 
 ## Tech
 
