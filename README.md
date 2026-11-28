@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="client/public/favicon.svg" alt="SleepTrack" width="112" />
+<img src="docs/icon.png" alt="SleepTrack" width="112" />
 
 # SleepTrack
 
